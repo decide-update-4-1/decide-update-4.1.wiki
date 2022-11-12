@@ -10,11 +10,11 @@ El tipo corresponderá a una de las siguientes categorías:
 
 * feat (nueva funcionalidad)
 * fix (corrección de bugs)
-* docs (actualización de documentación)
+* research (incorporación de código experimental, puede ser no funcional)
 * refactor (refactorización de código)
+* docs (actualización de documentación)
 * test (incorporación o modificación de tests)
 * conf (modificación de archivos de configuración)
-* research (incorporación de código bajo investigación, puede ser no funcional)
 
 ### Asunto
 
