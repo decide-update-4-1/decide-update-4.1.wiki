@@ -1,0 +1,14 @@
+Bienvenido a la wiki del repositorio de **decide-update-4.1**
+
+Este proyecto se ha desarrollado para la asignatura Evolución y Gestión de la Configuración por y para estudiantes de la Escuela Técnica Superior de Ingeniería Informática.
+
+Consiste en un fork de [Decide](https://github.com/EGCETSII/decide), con objetivo de actualizar las versiones utilizadas en el proyecto, de ahí su nombre 4.1 por Django 4.1
+
+## **Integrantes del grupo:**
+
+Alés Rodríguez, Manuel (manalerod@alum.us.es) <br>
+Fernández Fernández, Adrián (adrferfer@alum.us.es) <br>
+Patón Gutiérrez, Miguel (migpatgut@alum.us.es) <br>
+Romero Caro, Manuel Antonio (manromcar2@alum.us.es) <br>
+Toledo Mayorga, Alberto (albtolmay@alum.us.es) <br>
+Vera Casal, Borja (borvercas@alum.us.es) <br>
