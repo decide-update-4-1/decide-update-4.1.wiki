@@ -4,6 +4,6 @@ Una vez creada, se convertirá a issue dándole desde los ajustes de la propia n
 
 Cuando se haya creado la issue correspondiente, se le añadirá los siguientes elementos:
 * Miembros que participarán en la realización de dicha tarea.
-* Labels, según la finalidad de dicha tarea se añadirán unas u otras. Siempre debe aparecer una etiqueta de prioridad [`<high priority>`, `<medium priority>`, `<low priority>`] y la etiqueta de finalidad [`<conf>`, `<bug>`, `<documentation>`, `<feature>`, `<fix>`, `<change request>`].
+* Labels, según la finalidad de dicha tarea se añadirán unas u otras. Siempre debe aparecer una etiqueta de prioridad [`<high priority>`, `<medium priority>`, `<low priority>`] y la etiqueta de finalidad [`<conf>`, `<bug>`, `<documentation>`, `<feature>`, `<fix>`, `<hotfix>`].
 
 Si se comienza a trabajar en la issue se moverá a la columna "In progress" del tablero, si se ha terminado se moverá a la columna "Done".
