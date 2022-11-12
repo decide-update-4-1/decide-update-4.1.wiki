@@ -15,8 +15,7 @@ Vera Casal, Borja (borvercas@alum.us.es) <br>
 
 # Enlaces a documentación
 
-- [Diario del equipo general](https://github.com/egc-veleta/decide/wiki/Diario-del-Equipo-General)
-- Documentación sobre la [Integración entre repositorios](https://github.com/egc-veleta/decide/wiki/integraci%C3%B3n-entre-repositorios)
-- Documentación sobre la [Plantilla de commits](https://github.com/egc-veleta/decide/wiki/Plantilla-de-commits)
+- [Diario del equipo](https://github.com/egc-veleta/decide/wiki/Diario-del-Equipo-General)
+- Documentación sobre la [Política de commits](https://github.com/egc-veleta/decide/wiki/Plantilla-de-commits)
 - Documentación sobre la [Política de ramas](https://github.com/egc-veleta/decide/wiki/Pol%C3%ADtica-de-ramas)
 - Documentación sobre la [Creación de issues](https://github.com/egc-veleta/decide/wiki/Creaci%C3%B3n-de-issues)
