@@ -1,6 +1,6 @@
 ### Estructura de un commit
 
-`<tipo>` : `<asunto>`<br>
+`<tipo>`: `<asunto>`<br>
 <línea en blanco><br>
 `<cuerpo>`<br>
 
