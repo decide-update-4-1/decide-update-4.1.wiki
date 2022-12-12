@@ -15,7 +15,7 @@ Vera Casal, Borja (borvercas@alum.us.es) <br>
 
 # Enlaces a documentación
 
-- [Diario del equipo]()
+- [Diario del equipo](https://github.com/decide-update-4-1/decide-update-4.1/wiki/Diario-del-Equipo)
 - [Política de commits](https://github.com/decide-update-4-1/decide-update-4.1/wiki/Pol%C3%ADtica-de-commits)
 - [Política de ramas](https://github.com/decide-update-4-1/decide-update-4.1/wiki/Pol%C3%ADtica-de-ramas)
 - [Política de issues](https://github.com/decide-update-4-1/decide-update-4.1/wiki/Pol%C3%ADtica-de-issues)
