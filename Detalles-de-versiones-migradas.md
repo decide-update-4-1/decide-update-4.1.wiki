@@ -43,3 +43,9 @@ A continuación se detallan las librerías modificadas con su versión original 
 
 * selenium: Versión 4.7.2 usada para realizar pruebas de la aplicación (versión estable más reciente en el momento de actualización).
 [Documentación de librería selenium](https://pypi.org/project/selenium/4.7.2/)
+
+* boostrap-vue: Cambiada esta librería para frontend en algunos ficheros html debido a conflictos con versiones actuales de vue (aún en desarrollo en el momento de conflictos)
+[Documentación de librería boostrap-vue](https://bootstrap-vue.org/vue3)
+
+* boostrap: Librería usada para reemplazar boostrap-vue con la versión 5.2 para el correcto funcionamiento de algunas pantallas.
+[Documentación de librería boostrap v5.2](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
