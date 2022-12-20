@@ -18,10 +18,10 @@ Vera Casal, Borja (borvercas@alum.us.es) <br>
 | Miembro | Implicación |
 | ------------- | ------------- |
 | [Alés Rodríguez, Manuel](https://github.com/ManuelAles) | [8] |
-| [Fernández Fernández, Adrián](https://github.com/adrferfer) | [9] |
+| [Fernández Fernández, Adrián](https://github.com/adrferfer) | [10] |
 | [Patón Gutíerrez, Miguel](https://github.com/mpg97) | [7] |
 | [Romero Caro, Manuel Antonio](https://github.com/manromcar2) | [8] |
-| [Toledo Mayorga, Alberto](https://github.com/Albert0led0) | [9] |
+| [Toledo Mayorga, Alberto](https://github.com/Albert0led0) | [10] |
 | [Vera Casal, Borja](https://github.com/borvercas) | [10] |
 
 # Enlaces a documentación
