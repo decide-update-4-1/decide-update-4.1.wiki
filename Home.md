@@ -13,6 +13,17 @@ Romero Caro, Manuel Antonio (manromcar2@alum.us.es) <br>
 Toledo Mayorga, Alberto (albtolmay@alum.us.es) <br>
 Vera Casal, Borja (borvercas@alum.us.es) <br>
 
+## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+
+| Miembro | Implicación |
+| ------------- | ------------- |
+| [Alés Rodríguez, Manuel](https://github.com/ManuelAles) | [8] |
+| [Fernández Fernández, Adrián](https://github.com/adrferfer) | [9] |
+| [Patón Gutíerrez, Miguel](https://github.com/mpg97) | [7] |
+| [Romero Caro, Manuel Antonio](https://github.com/manromcar2) | [8] |
+| [Toledo Mayorga, Alberto](https://github.com/Albert0led0) | [9] |
+| [Vera Casal, Borja](https://github.com/borvercas) | [10] |
+
 # Enlaces a documentación
 
 - [Diario del equipo](https://github.com/decide-update-4-1/decide-update-4.1/wiki/Diario-del-Equipo)
